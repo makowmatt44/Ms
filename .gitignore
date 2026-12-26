@@ -3,3 +3,8 @@
 .vscode/
 .idea/
 *.swp
+
+# Secrets and dependencies (scroll-craft)
+.env
+.env.local
+node_modules/
